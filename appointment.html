@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book an Appointment with CarePlus Healthcare - Schedule your home healthcare consultation">
+    <title>Book Appointment | CarePlus Healthcare</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <div id="preloader"><div class="loader"></div></div>
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="fas fa-heartbeat me-2"></i>CarePlus Healthcare</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="insurance.html">Insurance</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-2"><a href="appointment.html" class="btn-nav btn">Book Appointment</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1 data-aos="fade-up">Book an Appointment</h1>
+            <p data-aos="fade-up" data-aos-delay="100">Schedule your consultation with our healthcare professionals</p>
+        </div>
+    </section>
+
+    <section class="section bg-white">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow-lg rounded-4 p-4 p-md-5" data-aos="fade-up">
+                        <h3 class="fw-bold text-center mb-4">Schedule Your Visit</h3>
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold small">Full Name <span class="text-danger">*</span></label>
+                                    <input type="text" class="form-control" required placeholder="Enter your full name">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold small">Phone Number <span class="text-danger">*</span></label>
+                                    <input type="tel" class="form-control" required placeholder="+234 XXX XXX XXXX">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold small">Email Address</label>
+                                    <input type="email" class="form-control" placeholder="your@email.com">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold small">Preferred Date <span class="text-danger">*</span></label>
+                                    <input type="date" class="form-control" required>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label fw-semibold small">Service Type <span class="text-danger">*</span></label>
+                                    <select class="form-select" required>
+                                        <option value="">Select a service</option>
+                                        <option>Skilled Nursing</option>
+                                        <option>Home Health Care</option>
+                                        <option>Therapy Services</option>
+                                        <option>Specialized Care</option>
+                                        <option>Patient Assistance</option>
+                                        <option>Medical Consultation</option>
+                                        <option>Other</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label fw-semibold small">Additional Notes</label>
+                                    <textarea class="form-control" rows="3" placeholder="Tell us about your specific needs or concerns..."></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-check">
+                                        <input type="checkbox" class="form-check-input" id="consent" required>
+                                        <label class="form-check-label small" for="consent">I consent to CarePlus Healthcare contacting me regarding my appointment.</label>
+                                    </div>
+                                </div>
+                                <div class="col-12 text-center">
+                                    <button type="submit" class="btn btn-primary btn-lg px-5">Submit Appointment Request</button>
+                                    <p class="text-muted small mt-3">We'll confirm your appointment within 24 hours.</p>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Contact Info Cards -->
+                    <div class="row g-3 mt-4">
+                        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                            <div class="card border-0 shadow-sm rounded-4 p-3 text-center">
+                                <i class="fas fa-phone-alt fa-2x mb-2" style="color:var(--primary);"></i>
+                                <h6 class="fw-bold mb-1">Call Us</h6>
+                                <p class="text-muted small mb-0">+234 800 123 4567</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                            <div class="card border-0 shadow-sm rounded-4 p-3 text-center">
+                                <i class="fas fa-envelope fa-2x mb-2" style="color:var(--primary);"></i>
+                                <h6 class="fw-bold mb-1">Email Us</h6>
+                                <p class="text-muted small mb-0">info@careplushealthcare.com</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                            <div class="card border-0 shadow-sm rounded-4 p-3 text-center">
+                                <i class="fab fa-whatsapp fa-2x mb-2" style="color:#25D366;"></i>
+                                <h6 class="fw-bold mb-1">WhatsApp</h6>
+                                <p class="text-muted small mb-0">Chat with us instantly</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4"><h5><i class="fas fa-heartbeat me-2"></i>CarePlus Healthcare</h5><p class="small">Compassionate healthcare delivered to your home.</p></div>
+                <div class="col-lg-4"><h5>Contact</h5><ul><li><i class="fas fa-phone-alt me-2"></i> +234 800 123 4567</li><li><i class="fas fa-envelope me-2"></i> info@careplushealthcare.com</li></ul></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; <span id="current-year">2025</span> CarePlus Healthcare. All rights reserved.</p></div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/2348001234567" class="whatsapp-float" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+    <a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
